@@ -6,7 +6,7 @@ import { projects, experiences } from "../constants";
 const generateAIResponse = (query: string) => {
   const q = query.toLowerCase();
 
-  // Dynamic Search in Projects
+ 
   const matchedProject = projects.find(p => 
     q.includes(p.title.toLowerCase().split(' ')[0]) || 
     q.includes(p.title.toLowerCase().split(' ').pop() || 'xyz123')

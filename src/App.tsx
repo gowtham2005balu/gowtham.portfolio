@@ -67,7 +67,7 @@ function Home() {
   );
 }
 
-function MainContent({ isDarkMode, toggleTheme, scaleX }: any) {
+function MainContent({ scaleX }: any) {
   const location = useLocation();
 
   return (
@@ -84,7 +84,7 @@ function MainContent({ isDarkMode, toggleTheme, scaleX }: any) {
         </svg>
       </div>
 
-      <Navbar isDarkMode={isDarkMode} toggleTheme={toggleTheme} scaleX={scaleX} />
+      <Navbar scaleX={scaleX} />
 
       <AnimatePresence mode="wait">
         <motion.div key={location.pathname}>
@@ -104,6 +104,12 @@ function MainContent({ isDarkMode, toggleTheme, scaleX }: any) {
 }
 
 export default function App() {
+  // Always enforce Dark Mode
+  useEffect(() => {
+    document.documentElement.classList.add('dark');
+    localStorage.setItem('theme', 'dark');
+  }, []);
+
   // Initialize Lenis for premium smooth scrolling
   useEffect(() => {
     const lenis = new Lenis({
@@ -135,34 +141,10 @@ export default function App() {
     restDelta: 0.001
   });
 
-  const [isDarkMode, setIsDarkMode] = useState(() => {
-    if (typeof window !== 'undefined') {
-      return localStorage.getItem('theme') === 'dark' ||
-        (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
-    }
-    return false;
-  });
-
-  useEffect(() => {
-    if (isDarkMode) {
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('theme', 'dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-      localStorage.setItem('theme', 'light');
-    }
-  }, [isDarkMode]);
-
-  const toggleTheme = () => setIsDarkMode(!isDarkMode);
-
   return (
     <Router>
       <ScrollToTop />
-      <MainContent 
-        isDarkMode={isDarkMode} 
-        toggleTheme={toggleTheme} 
-        scaleX={scaleX} 
-      />
+      <MainContent scaleX={scaleX} />
     </Router>
   );
 }

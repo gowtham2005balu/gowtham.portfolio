@@ -41,11 +41,11 @@ const generateAIResponse = (query: string) => {
   }
   
   if (q.includes("education") || q.includes("cgpa") || q.includes("college")) {
-    return `I am currently pursuing a B.E in CSE at St. Josephs Institute of Technology (2022-2026), maintaining an excellent GPA of 8.09! 🎓`;
+    return `I completed my B.E in CSE at St. Josephs Institute of Technology (2022-2026), maintaining an excellent GPA of 8.10! 🎓`;
   }
   
   if (q.includes("contact") || q.includes("email") || q.includes("hire") || q.includes("reach")) {
-    return `I am always open to new opportunities! You can reach me at:\n📧 gowthambalu2005@gmail.com\n📱 +91 7200677267\n✈️ Telegram: @gowthambalu`;
+    return `I am always open to new opportunities! You can reach me at:\n📧 gowthambalu2005@gmail.com\n📱 WhatsApp / Phone: +91 9025835854`;
   }
   
   if (q === "hi" || q === "hello" || q.includes("hey")) {

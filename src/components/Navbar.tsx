@@ -1,5 +1,5 @@
-import { motion, useScroll, useSpring } from "motion/react";
-import { Menu, X, Github, Linkedin, Mail, Sun, Moon, ArrowLeft } from "lucide-react";
+import { motion } from "motion/react";
+import { Menu, X, Github, Linkedin, Mail, ArrowLeft } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import Magnetic from "./Magnetic";
@@ -13,12 +13,10 @@ const navLinks = [
 ];
 
 interface NavbarProps {
-  isDarkMode: boolean;
-  toggleTheme: () => void;
   scaleX: any;
 }
 
-export default function Navbar({ isDarkMode, toggleTheme, scaleX }: NavbarProps) {
+export default function Navbar({ scaleX }: NavbarProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
@@ -80,33 +78,34 @@ export default function Navbar({ isDarkMode, toggleTheme, scaleX }: NavbarProps)
               <Magnetic strength={0.3}>
                 <Link
                   to={link.href}
-                  className={`text-[10px] font-bold tracking-[0.3em] uppercase hover:text-accent transition-colors block px-4 py-2 ${
-                    isDarkMode ? 'text-primary/80' : 'text-primary'
-                  }`}
+                  className="text-[10px] font-bold tracking-[0.3em] uppercase hover:text-accent transition-colors block px-4 py-2 text-primary/80"
                 >
                   {link.name}
                 </Link>
               </Magnetic>
             </motion.div>
           ))}
-          <div className={`flex items-center gap-1 ml-4 border-l pl-4 ${isDarkMode ? 'border-primary/10' : 'border-primary/20'}`}>
-            <Magnetic strength={0.5}>
-              <button
-                onClick={toggleTheme}
-                className={`p-3 rounded-2xl transition-colors hover:text-accent ${isDarkMode ? 'text-primary/80' : 'text-primary'}`}
-                aria-label="Toggle Theme"
+          <div className="flex items-center gap-3 ml-6 border-l border-white/10 pl-6">
+            <Magnetic strength={0.4}>
+              <a 
+                href="https://github.com/gowtham2005balu" 
+                target="_blank" 
+                rel="noreferrer" 
+                aria-label="GitHub Profile"
+                className="w-10 h-10 rounded-full flex items-center justify-center bg-white/5 hover:bg-accent hover:text-black transition-all duration-300 text-white/80 shadow-sm"
               >
-                {isDarkMode ? <Sun size={18} /> : <Moon size={18} />}
-              </button>
-            </Magnetic>
-            <Magnetic strength={0.5}>
-              <a href="https://github.com/gowtham2005balu" target="_blank" rel="noreferrer" className={`p-3 rounded-2xl transition-colors hover:text-accent ${isDarkMode ? 'text-primary/80' : 'text-primary'}`}>
-                <Github size={18} />
+                <Github size={17} />
               </a>
             </Magnetic>
-            <Magnetic strength={0.5}>
-              <a href="https://www.linkedin.com/in/gowthamb2005" target="_blank" rel="noreferrer" className={`p-3 rounded-2xl transition-colors hover:text-accent ${isDarkMode ? 'text-primary/80' : 'text-primary'}`}>
-                <Linkedin size={18} />
+            <Magnetic strength={0.4}>
+              <a 
+                href="https://www.linkedin.com/in/gowthamb2005" 
+                target="_blank" 
+                rel="noreferrer" 
+                aria-label="LinkedIn Profile"
+                className="w-10 h-10 rounded-full flex items-center justify-center bg-white/5 hover:bg-accent hover:text-black transition-all duration-300 text-white/80 shadow-sm"
+              >
+                <Linkedin size={17} />
               </a>
             </Magnetic>
           </div>
@@ -114,12 +113,6 @@ export default function Navbar({ isDarkMode, toggleTheme, scaleX }: NavbarProps)
 
         {/* Mobile Menu Toggle */}
         <div className="flex items-center gap-4 md:hidden">
-          <button
-            onClick={toggleTheme}
-            className={`p-2 rounded-full transition-colors ${isDarkMode ? 'hover:bg-primary/5 text-primary/60' : 'hover:bg-primary/10 text-primary'}`}
-          >
-            {isDarkMode ? <Sun size={18} /> : <Moon size={18} />}
-          </button>
           <button onClick={() => setIsOpen(!isOpen)}>
             {isOpen ? <X /> : <Menu />}
           </button>
@@ -131,7 +124,7 @@ export default function Navbar({ isDarkMode, toggleTheme, scaleX }: NavbarProps)
         <motion.div
           initial={{ opacity: 0, height: 0 }}
           animate={{ opacity: 1, height: "auto" }}
-          className={`md:hidden border-t ${isDarkMode ? 'glass border-primary/5' : 'bg-secondary text-primary border-primary/10'}`}
+          className="md:hidden border-t glass border-primary/5"
         >
           <div className="flex flex-col p-6 gap-4">
             {isProjectPage && (
@@ -153,7 +146,7 @@ export default function Navbar({ isDarkMode, toggleTheme, scaleX }: NavbarProps)
                 {link.name}
               </Link>
             ))}
-            <div className={`flex gap-6 pt-4 border-t ${isDarkMode ? 'border-primary/5' : 'border-primary/10'}`}>
+            <div className="flex gap-6 pt-4 border-t border-primary/5">
               <a href="https://github.com/gowtham2005balu" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors text-primary"><Github /></a>
               <a href="https://www.linkedin.com/in/gowthamb2005" target="_blank" rel="noreferrer" className="hover:text-accent transition-colors text-primary"><Linkedin /></a>
               <a href="mailto:gowthambalu2005@gmail.com" className="hover:text-accent transition-colors text-primary"><Mail /></a>

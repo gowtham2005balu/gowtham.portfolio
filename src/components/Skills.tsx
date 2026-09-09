@@ -5,27 +5,27 @@ const skillCategories = [
   {
     title: "Languages",
     icon: <Code size={24} />,
-    skills: ["Python", "SQL", "C", "Java", "JavaScript"],
+    skills: ["Python", "JavaScript", "TypeScript", "SQL", "HTML/CSS", "C", "Java"],
   },
   {
     title: "Frameworks",
     icon: <Layout size={24} />,
-    skills: ["Flutter", "React", "Flask", "Tailwind CSS", "Bootstrap"],
+    skills: ["React.js", "Flutter", "Node.js", "Express.js", "Flask", "Tailwind CSS", "Bootstrap"],
   },
   {
-    title: "Tools",
+    title: "Tools & Technologies",
     icon: <Settings size={24} />,
-    skills: ["Excel", "PowerPoint", "MySQL", "Figma"],
+    skills: ["Git & GitHub", "Vite", "Postman", "Firebase", "REST APIs", "Figma", "MySQL", "Docker"],
   },
   {
     title: "Platforms",
     icon: <Terminal size={24} />,
-    skills: ["Jupyter Notebook", "Visual Studio Code"],
+    skills: ["Visual Studio Code", "Vercel", "Jupyter Notebook"],
   },
   {
     title: "Soft Skills",
     icon: <Users size={24} />,
-    skills: ["People Management", "Excellent Communication", "Team Work"],
+    skills: ["People Management", "Excellent Communication", "Team Work", "Problem Solving"],
   },
 ];
 

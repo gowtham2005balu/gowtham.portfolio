@@ -86,7 +86,7 @@ export default function ProjectDetail() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5 }}
-            className="grid grid-cols-2 md:grid-cols-4 gap-8 p-10 bg-primary/5 backdrop-blur-xl rounded-[3rem] border border-primary/10"
+            className="grid grid-cols-2 md:grid-cols-4 gap-8 p-10 bg-white/5 backdrop-blur-xl rounded-[3rem] border border-white/10"
           >
             {[
               { label: "Category", value: project.subtitle.split(' ')[0] },
@@ -95,8 +95,8 @@ export default function ProjectDetail() {
               { label: "Status", value: "Completed" }
             ].map((stat, i) => (
               <div key={i} className="space-y-1">
-                <p className="text-[10px] uppercase tracking-widest font-bold text-black/60 dark:text-white/60">{stat.label}</p>
-                <p className="text-lg font-bold text-black dark:text-white">{stat.value}</p>
+                <p className="text-[10px] uppercase tracking-widest font-bold text-white/60">{stat.label}</p>
+                <p className="text-lg font-bold text-white">{stat.value}</p>
               </div>
             ))}
           </motion.div>

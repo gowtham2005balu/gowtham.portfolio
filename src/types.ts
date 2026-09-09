@@ -18,6 +18,16 @@ export interface Project {
   gallery?: string[];
 }
 
+export interface ExperienceProject {
+  title: string;
+  category: "Web App" | "Mobile App" | "Web Site";
+  description: string;
+  tech: string[];
+  liveUrl?: string;
+  githubUrl?: string;
+  stats?: string;
+}
+
 export interface ExperienceItem {
   id: string;
   company: string;
@@ -32,4 +42,5 @@ export interface ExperienceItem {
   achievements?: string[];
   skillsGained?: string[];
   detailedDescription?: string;
+  projects?: ExperienceProject[];
 }

@@ -178,7 +178,7 @@ export const experiences: import('./types').ExperienceItem[] = [
     id: "zuntra-digital-ui-ux",
     company: "Zuntra Digital",
     location: "Chennai",
-    role: "UI UX Developer, App Developer",
+    role: "App Developer & Full Stack Developer",
     period: "Present",
     description: [
       "Built high-performance Flutter apps.",
@@ -186,33 +186,147 @@ export const experiences: import('./types').ExperienceItem[] = [
       "Contributed to agile cross-functional teams.",
       "Work in real-time Project and build a application.",
     ],
-    overview: "Worked as a UI/UX and Flutter Developer, contributing to real-time mobile application development with a focus on performance and user experience.",
-    tech: ["Flutter", "Dart", "REST APIs", "Figma (UI Design)", "Git & GitHub"],
+    overview: "Worked as an App Developer & Full Stack Developer, contributing to real-time mobile and web applications with a focus on performance, scalability, and seamless user experience.",
+    tech: ["Flutter", "Dart", "React.js", "Node.js", "REST APIs", "Git & GitHub"],
     contributions: [
-      "Built scalable mobile applications using Flutter.",
-      "Designed intuitive and user-friendly UI screens.",
-      "Improved UX by enhancing navigation and layout structure.",
-      "Worked on real-time project features and updates.",
-      "Integrated backend APIs for dynamic data handling."
+      "Built scalable mobile and web applications with modern architecture.",
+      "Designed intuitive, high-performance UI and responsive layouts.",
+      "Integrated secure REST APIs and dynamic data endpoints.",
+      "Engineered real-time project features and optimized state management.",
+      "Collaborated on agile feature delivery and code reviews."
     ],
     responsibilities: [
       "Collaborated with cross-functional teams (designers & developers).",
       "Participated in Agile sprint planning and daily standups.",
       "Tested and debugged applications for smooth performance.",
-      "Maintained clean and reusable code structure."
+      "Maintained clean, modular, and reusable code structure."
     ],
     achievements: [
-      "Successfully delivered key features in a live project.",
-      "Improved app responsiveness and reduced load time.",
-      "Gained hands-on experience in production-level apps."
+      "Successfully delivered key features in live production environments.",
+      "Improved app responsiveness and reduced load times significantly.",
+      "Gained hands-on experience shipping production-grade applications."
     ],
     skillsGained: [
-      "UI/UX Design Principles",
+      "Full-Stack Development",
       "Mobile App Development",
-      "Problem Solving",
-      "Team Collaboration"
+      "API Integration & Performance",
+      "Agile Collaboration"
     ],
-    detailedDescription: "Worked on real-time mobile applications where I handled both UI design and app development using Flutter. Focused on delivering smooth, responsive, and user-friendly interfaces while collaborating in an Agile team environment."
+    detailedDescription: "Contributed to end-to-end mobile and web application development, combining intuitive UI engineering with backend API integrations. Delivered smooth, responsive, and robust digital solutions while collaborating in an Agile team environment.",
+    projects: [
+      {
+        title: "Rentit Web App",
+        category: "Web App",
+        description: "Full-stack rental marketplace web application with product listings, dynamic routing, and responsive dashboard workflows.",
+        tech: ["React.js", "Node.js", "REST APIs", "TailwindCSS"],
+        liveUrl: "https://rentit-web-app.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/Rentit-web-App",
+        stats: "Full-Stack Web App"
+      },
+      {
+        title: "AttendX Web",
+        category: "Web App",
+        description: "Automated attendance tracking and analytics dashboard with clean path-based navigation, reporting, and session management.",
+        tech: ["React.js", "TypeScript", "TailwindCSS", "REST APIs"],
+        liveUrl: "https://attend-x-web.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/AttendX-web",
+        stats: "Smart Attendance Dashboard"
+      },
+      {
+        title: "Huzzler Mobile App",
+        category: "Mobile App",
+        description: "Cross-platform mobile application engineered with Flutter for seamless on-demand services, user profile discovery, and real-time feeds.",
+        tech: ["Flutter", "Dart", "REST APIs", "State Management"],
+        githubUrl: "https://github.com/gowtham2005balu/Huzzler-main",
+        stats: "Production Flutter Mobile App"
+      },
+      {
+        title: "Rentit Mobile App",
+        category: "Mobile App",
+        description: "High-performance Flutter mobile application featuring catalog browsing, booking flows, push notifications, and fast UI transitions.",
+        tech: ["Flutter", "Dart", "Firebase", "REST APIs"],
+        stats: "Rental Marketplace Mobile App"
+      },
+      {
+        title: "AttendX Mobile",
+        category: "Mobile App",
+        description: "Instant mobile attendance check-in app with geolocation validation, QR code scanning, and offline-first data sync.",
+        tech: ["Flutter", "Dart", "Geolocator", "Local Database"],
+        stats: "Mobile Attendance App"
+      },
+      {
+        title: "Huzzler Web Platform",
+        category: "Web Site",
+        description: "Official web platform with SEO metadata, module slugs, alt tags, and responsive high-conversion landing sections.",
+        tech: ["React", "Vite", "TailwindCSS", "SEO"],
+        liveUrl: "https://huzzler-web.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/huzzler-web",
+        stats: "Platform Website"
+      },
+      {
+        title: "Entwy Web",
+        category: "Web Site",
+        description: "Interactive brand platform featuring custom bridge layout styles, smooth animations, and optimized asset delivery.",
+        tech: ["React", "TailwindCSS", "Framer Motion"],
+        liveUrl: "https://entwy-web.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/Entwy-web",
+        stats: "Modern Brand Portal"
+      },
+      {
+        title: "Pawzy Web",
+        category: "Web Site",
+        description: "Dedicated pet care and adoption discovery platform with responsive design, product catalog, and interactive UI.",
+        tech: ["React", "Vite", "TailwindCSS"],
+        liveUrl: "https://pawzy-web.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/-Pawzy-web",
+        stats: "Pet Care Platform"
+      },
+      {
+        title: "Zuca Web",
+        category: "Web Site",
+        description: "Modern product showcase web application featuring clean URL path routing, sleek aesthetics, and micro-interactions.",
+        tech: ["React", "TailwindCSS", "Vite"],
+        liveUrl: "https://zuca-web.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/Zuca-web",
+        stats: "Product Showcase"
+      },
+      {
+        title: "Hiremind Web",
+        category: "Web Site",
+        description: "AI-powered talent recruitment platform landing experience designed and optimized for mobile screens.",
+        tech: ["React", "Responsive UI", "TailwindCSS"],
+        liveUrl: "https://hiremind-web-two.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/Hiremind-web",
+        stats: "AI Hiring Portal"
+      },
+      {
+        title: "Wiviy Web",
+        category: "Web Site",
+        description: "Digital experience website with high aesthetic fidelity, fluid layout responsiveness, and modern web design standards.",
+        tech: ["React", "Vite", "CSS3"],
+        liveUrl: "https://wiviy-web.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/wiviy-web",
+        stats: "Digital Experience Site"
+      },
+      {
+        title: "Rentit Blog",
+        category: "Web Site",
+        description: "Content & editorial hub for rental guides, category insights, and equipment tips integrated with Vercel deployment.",
+        tech: ["React", "Markdown", "TailwindCSS"],
+        liveUrl: "https://rentit-blog.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/rentit-blog",
+        stats: "Content & Publishing Hub"
+      },
+      {
+        title: "Huzzler Blog",
+        category: "Web Site",
+        description: "Tech and community blogging platform featuring native anchor links, fast article routing, and social share features.",
+        tech: ["React", "TailwindCSS", "Vercel"],
+        liveUrl: "https://huzzler-blog.vercel.app",
+        githubUrl: "https://github.com/gowtham2005balu/huzzler-blog",
+        stats: "Community Blog Engine"
+      }
+    ]
   },
   {
     id: "mentarro-fullstack",

@@ -161,9 +161,7 @@ export default function Hero() {
           variants={itemVariants}
           className="text-sm md:text-lg text-[#a3a3a3] max-w-2xl mx-auto mb-10 leading-relaxed font-medium"
         >
-          Final-year B.E student specializing in App Development, UI/UX, 
-          <span className="text-[#e5e5e5] font-semibold"> Machine Learning</span>, and <span className="text-[#e5e5e5] font-semibold">Web Development</span>. 
-          Passionate about building smart, data-driven solutions.
+          <span className="text-[#e5e5e5] font-semibold">App Developer & Full-Stack Developer</span> — building modern web apps, mobile applications, and AI-powered solutions that create real-world impact.
         </motion.p>
 
         <motion.div

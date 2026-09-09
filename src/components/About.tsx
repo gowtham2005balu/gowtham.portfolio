@@ -7,7 +7,7 @@ const education = [
     degree: "BE Computer Science Engineering",
     period: "2022 - 2026",
     location: "Chennai, India",
-    gpa: "8.09",
+    gpa: "8.10",
   },
   {
     institution: "Sri Shanmuka Matric Hr. Sec School",
@@ -59,11 +59,13 @@ export default function About() {
             <motion.h2 variants={itemVariants} className="text-3xl font-bold mb-8 tracking-tighter flex items-center gap-4">
               <span className="w-12 h-px bg-accent" /> SUMMARY
             </motion.h2>
-            <motion.p variants={itemVariants} className="text-xl text-white/70 dark:text-white/80 leading-relaxed mb-10">
-              Final-year B.E student in Computer Science And Engineering with hands-on project experience in App Development, UI UX, machine learning, and web development. 
-              Skilled in Python, Java, SQL, and JavaScript, with a passion for building smart, data-driven solutions. 
-              Quick learner with strong problem-solving skills, eager to contribute and grow through real-world tech opportunities.
-            </motion.p>
+            <motion.div variants={itemVariants} className="p-6 md:p-8 bg-white/5 border border-white/10 rounded-3xl mb-8 hover:border-accent/30 transition-all backdrop-blur-sm">
+              <p className="text-base md:text-lg text-white/90 leading-relaxed">
+                <span className="text-accent font-semibold">Computer Science &amp; Engineering Graduate</span> with a strong foundation in full-stack development, mobile engineering, and applied machine learning. Experienced in architecting and delivering production-grade solutions across <span className="text-white font-semibold">Web</span>, <span className="text-white font-semibold">Mobile</span>, and <span className="text-white font-semibold">AI/ML</span> domains.
+                Technically proficient in <span className="text-accent font-medium">Python</span>, <span className="text-accent font-medium">TypeScript</span>, <span className="text-accent font-medium">React</span>, <span className="text-accent font-medium">Flutter</span>, and <span className="text-accent font-medium">Node.js</span> — with a disciplined approach to clean code, system design, and performance optimization.
+                Seeking to leverage technical expertise and cross-domain experience to contribute meaningfully to innovative, high-impact engineering teams.
+              </p>
+            </motion.div>
             <motion.div variants={itemVariants} className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="flex items-center gap-4 text-white/60 dark:text-white/70 group">
                 <div className="w-10 h-10 rounded-full bg-accent/5 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-all duration-300">
@@ -75,7 +77,7 @@ export default function About() {
                 <div className="w-10 h-10 rounded-full bg-accent/5 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-all duration-300">
                   <Phone size={18} />
                 </div>
-                <span className="text-sm font-medium">+91 7200677267</span>
+                <span className="text-sm font-medium">+91 9025835854</span>
               </div>
               <div className="flex items-center gap-4 text-white/60 dark:text-white/70 group">
                 <div className="w-10 h-10 rounded-full bg-accent/5 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-white transition-all duration-300">
@@ -121,7 +123,7 @@ export default function About() {
                   <p className="text-white/60 dark:text-white/70 font-medium mb-2">{edu.institution}</p>
                   <div className="flex flex-wrap items-center gap-3 mt-4">
                     <span className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-white/10 text-[10px] uppercase tracking-widest font-bold text-white/60 hover:border-accent/30 transition-colors"><MapPin size={12} /> {edu.location}</span>
-                    {edu.gpa && <span className="px-3 py-1.5 rounded-full border border-white/10 text-[10px] uppercase tracking-widest font-bold text-accent hover:border-accent/30 transition-colors">GPA: {edu.gpa}</span>}
+                    {edu.gpa && <span className="px-3 py-1.5 rounded-full border border-white/10 text-[10px] uppercase tracking-widest font-bold text-accent hover:border-accent/30 transition-colors">CGPA: {edu.gpa}</span>}
                     {edu.percentage && <span className="px-3 py-1.5 rounded-full border border-white/10 text-[10px] uppercase tracking-widest font-bold text-accent hover:border-accent/30 transition-colors">PERCENTAGE: {edu.percentage}</span>}
                   </div>
                 </motion.div>

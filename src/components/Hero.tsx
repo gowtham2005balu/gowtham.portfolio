@@ -172,15 +172,37 @@ export default function Hero() {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             href="#projects"
-            className="px-6 py-3 bg-[#86efac] dark:bg-[#f5f5f4] text-[#022c22] dark:text-[#0a0a0a] rounded-full font-bold flex items-center gap-2 hover:bg-[#6ee7b7] dark:hover:bg-white transition-all duration-300 shadow-[0_0_20px_rgba(16,185,129,0.3)] dark:shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-[0_0_35px_rgba(16,185,129,0.6)] dark:hover:shadow-[0_0_35px_rgba(255,255,255,0.5)] text-sm md:text-base"
+            onClick={(e) => {
+              e.preventDefault();
+              const el = document.getElementById("projects");
+              if (el) {
+                if ((window as any).lenis) {
+                  (window as any).lenis.scrollTo(el, { offset: -80 });
+                } else {
+                  el.scrollIntoView({ behavior: "smooth" });
+                }
+              }
+            }}
+            className="px-6 py-3 bg-[#86efac] dark:bg-[#f5f5f4] text-[#022c22] dark:text-[#0a0a0a] rounded-full font-bold flex items-center gap-2 hover:bg-[#6ee7b7] dark:hover:bg-white transition-all duration-300 shadow-[0_0_20px_rgba(16,185,129,0.3)] dark:shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-[0_0_35px_rgba(16,185,129,0.6)] dark:hover:shadow-[0_0_35px_rgba(255,255,255,0.5)] text-sm md:text-base cursor-pointer"
           >
             View Projects <ArrowRight size={18} />
           </motion.a>
           <motion.a
             whileHover={{ scale: 1.05, backgroundColor: "rgba(16,185,129,0.1)", borderColor: "rgba(16,185,129,0.3)" }}
             whileTap={{ scale: 0.95 }}
-            href="mailto:gowthambalu2005@gmail.com"
-            className="px-6 py-3 border border-white/20 text-[#f5f5f4] bg-[#0a0a0a]/50 backdrop-blur-md rounded-full font-medium flex items-center gap-2 transition-all duration-300 text-sm md:text-base"
+            href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              const el = document.getElementById("contact");
+              if (el) {
+                if ((window as any).lenis) {
+                  (window as any).lenis.scrollTo(el, { offset: -80 });
+                } else {
+                  el.scrollIntoView({ behavior: "smooth" });
+                }
+              }
+            }}
+            className="px-6 py-3 border border-white/20 text-[#f5f5f4] bg-[#0a0a0a]/50 backdrop-blur-md rounded-full font-medium flex items-center gap-2 transition-all duration-300 text-sm md:text-base cursor-pointer hover:border-accent/40"
           >
             Get in Touch <Mail size={18} />
           </motion.a>
